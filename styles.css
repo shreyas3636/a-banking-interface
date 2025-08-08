@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(212, 212, 212);
+}
+
+.whitecnt {
+  height: 35vw;
+  width: 70vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  background-color: white;
+  border-radius: 20px;
+  padding: 2%;
+  font-size: 4vw;
+  font-weight: normal;
+}
+
+.money {
+  color: green;
+}
+
+.deposit {
+  background-color: rgb(78, 237, 78);
+  height: 20%;
+  width: 75%;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+  padding: 2%;
+  margin: 2% 0 1%;
+  border: none;
+  font-size: 60%;
+}
+
+.withdraw {
+  background-color: rgb(234, 90, 90);
+  height: 20%;
+  width: 75%;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+  padding: 2%;
+  margin-top: 1%;
+  border: none;
+  font-size: 60%;
+}
